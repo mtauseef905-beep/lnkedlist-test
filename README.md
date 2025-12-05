@@ -1,0 +1,2 @@
+I worked on a simple singly linked list and added a toy problem of reversing the list. Which would  just take whatever order the list is in and flip it without making a new list. So if the list was 1 -> 2 -> 3, after calling reverse() it becomes 3 -> 2 -> 1.
+I added the reverse() method directly inside my LinkedList class and then wrote a test file (LinkedListTest.java) to try it out. I tested reversing on empty lists, one-element lists, and normal lists.
